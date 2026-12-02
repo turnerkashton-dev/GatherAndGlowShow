@@ -952,6 +952,8 @@ body {
         background: linear-gradient(-45deg, #af320c, #a80b47, #0a7aa3, #0a9675);
     background-size: 400% 400%;
     animation: gradient 15s ease infinite;
+
+
   }
 
   
@@ -1264,7 +1266,7 @@ body {
     /*absolute within position is allowing the free floating placement*/
     position: absolute;
 
-    margin-top: 89vh;
+    margin-top: 96vh;
     padding-bottom: 0px;
     font-size: 1rem;
 
